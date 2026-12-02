@@ -81,6 +81,9 @@ streamlit run demo_showcase.py --server.port 8501
 ## 👨‍💻 Author
 
 ​Manepalli Satyanarayana
+
 ​GitHub: https://github.com/satyanarayana51115/visual-pixel-diff-sentinel.git
+
 ​Portfolio: satya-automation-portfolio
+
 LinkedIn: Manepalli Satyanarayana
