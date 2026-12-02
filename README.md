@@ -25,6 +25,9 @@ Eliminates non-deterministic Vision-LLM hallucinations and API token costs by pe
 ### 2. Regressed Build (`/ui-v1` vs `/ui-v2`) — `FAIL (45.562% Drift | 63,149 Changed Pixels)`
 ![Fail Dashboard](assets/fail_dashboard.png)
 
+### 3. Automated 5-Test Pytest Verification Suite (`5 Passed`)
+![Pytest Verification](assets/terminal_pytest_proof.png)
+
 ---
 
 ## 📂 Project Structure
